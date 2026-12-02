@@ -1,0 +1,233 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cygan1 {
+    background-color: bisque;
+    padding: 25px;
+    width: 25%;
+}
+
+.cygan2 {
+    border: 1px solid darkgray;
+    width: 15%;
+    border-radius: 10px;
+    padding: 15px;
+    background: lightgray;
+}
+
+.cygan3 {
+    border-left: 15px blue solid;
+    background-color: lightblue;
+    width: 20%;
+    padding: 15px;
+}
+
+.cygan-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+}
+
+.cygan-button1 {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.cygan-button2 {
+    border: 1px solid lightgray;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.cygan-boxy{
+    display: flex;
+    flex-direction: row;
+}
+
+.cygan-boxABC {
+    background: lightblue;
+    padding: 10px;
+    margin: 10px;
+    height: 40px;
+    width: 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.cygan-panel {
+    background: lightpink;
+    padding: 30px;
+    text-align: center;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.cygan-gotowe {
+    background: white;
+    padding: 5px;
+    width: 120px;
+    margin-left: 50%;
+    border-radius: 15px;
+}
+
+.cygan-pasek {
+    background: rgb(23, 25, 43);
+    display: flex;
+    flex-direction: row;
+    color: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.cygan-pasek2 {
+    display: flex;
+    flex-direction: row;
+    margin-left: 80%;
+    width: 500px;
+    padding: 20px;
+    gap: 10px;
+}
+
+.cygan-link {
+    color: white;
+}
+
+.cygan-plan {
+    margin-top: 10px;
+}
+
+.cygan-plan1 {
+    background: rgb(182, 182, 255);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.cygan-plan2 {
+    background: rgb(241, 194, 255);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.cygan-plan3 {
+    background: rgb(188, 255, 182);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.cygan-pobieranie {
+    display: flex;
+    flex-direction: row;
+    background: lightgray;
+    width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 20px;
+}
+
+.cygan-ikona {
+    display: flex;
+    background: plum;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.cygan-plik {
+    width: 80%;
+}
+
+.cygan-poblink {
+    display: flex;
+    background: blue;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    justify-content: end;
+    margin-top: 25px;
+}
+
+.cygan-znaczniki {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cygan-znacznik {
+    background: lightblue;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 20%;
+}
+
+.cygan-rownosc {
+    display: flex;
+    background: lightgoldenrodyellow;
+    padding: 20px;
+    gap: 20px;
+}
+
+.cygan-kolumna {
+    text-align: left;
+    background: lightblue;
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.cygan-kolumna2 {
+    text-align: left;
+    background: lightpink;
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.cygan-rownosc2 {
+    display: flex;
+    background: rgb(156, 221, 241);
+    padding: 20px;
+    gap: 20px;
+}
+
+.cygan-kolymna {
+    text-align: left;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    width: 25%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.cygan-kolymna2 {
+    text-align: left;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    width: 75%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.cygan-harmonogram {
+    background: rgb(255, 166, 166);
+    padding: 10px;
+}
