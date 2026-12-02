@@ -1,0 +1,342 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.naglowek{
+    background: yellow;
+    padding: 25px;
+    width: 25%;
+}
+
+.lista{
+    border: 1px solid darkgray;
+    width: 15%;
+    border-radius: 10px;
+    padding: 15px;
+    background: lightgray;
+}
+
+
+.komunikat{
+    display: flex;
+}
+.komunikat2{
+    background: blue;
+    width: 10px;
+}
+.komunikat3{
+    background: lightblue;
+    width: 20%;
+    padding: 10px;
+}
+
+.przyciski{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+}
+.button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    
+}
+.button2{
+    border: 1px solid lightgray;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+
+.kafel{
+    display: flex;
+    flex-direction: row;
+}
+.kafelA{
+    background: lightblue;
+    padding: 10px;
+    margin: 10px;
+    height: 40px;
+    width: 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+.panel1{
+    background: lightpink;
+    padding: 30px;
+    text-align: center;
+    width: 50%;
+    border-radius: 10px;
+}
+.panel2{
+    background: white;
+    padding: 5px;
+    width: 120px;
+    margin-left: 50%;
+    border-radius: 15px;
+}
+
+
+.menu{
+    background: rgb(23, 25, 43);
+    display: flex;
+    flex-direction: row;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.menu1{
+    display: flex;
+    flex-direction: row;
+    margin-left: 80%;
+    width: 500px;
+}
+.menuu{
+    margin: 10px;
+}
+
+
+
+.kolba{
+    margin-top: 10px;
+}
+.kolba1{
+    background: rgb(182, 182, 255);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+.kolba2{
+    background: rgb(241, 194, 255);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+.kolba3{
+    background: rgb(188, 255, 182);
+    padding: 6px;
+    width: 25%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+
+.porabianie{
+    display: flex;
+    flex-direction: row;
+    background: lightgoldenrodyellow;
+    width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 20px;
+}
+.pdf{
+    display: flex;
+    background: plum;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.povlaz{
+    display: flex;
+    background: blue;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    justify-content: end;
+    margin-top: 25px;
+}
+.sraken{
+    width: 80%;
+}
+
+
+.kategorie{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    background: lightgray;
+    margin: 10px;
+}
+.znacznik{
+    background: lightblue;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 20%;
+}
+
+
+.kolmy{
+    display: flex;
+    background: lightgoldenrodyellow;
+    padding: 20px;
+    gap: 20px;
+}
+.lewe{
+    text-align: left;
+    background: lightblue;
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+.prawe{
+    text-align: left;
+    background: lightpink;
+    padding: 10px;
+    width: 50%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+
+.kolmy2{
+    display: flex;
+    background: rgb(156, 221, 241);
+    padding: 20px;
+    gap: 20px;
+}
+.lewe2{
+    text-align: left;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    width: 25%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+.prawe2{
+    text-align: left;
+    background: rgb(255, 255, 255);
+    padding: 10px;
+    width: 75%;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+
+.Harmo{
+    background: rgb(255, 166, 166);
+    padding: 10px;
+}
+.harmono{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    background: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.godz{
+    color:blue;
+    font-weight: bold;
+}
+
+
+.siatka{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: lightgray;
+    padding: 20px;
+}
+.tematy{
+    background: white;
+    padding: 10px;
+    width: 25%;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.karty{
+    display: flex;
+    gap: 10px;
+    background: lightblue;
+    padding: 20px;
+}
+.povlaz2{
+    display: flex;
+    background: blue;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    justify-content: end;
+    margin-top: 25px;
+    width: 50px;
+}
+.karta{
+    background: white;
+    width: 33.33%;
+    padding: 20px;
+    border-radius: 10px;
+}
+.opis{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.newsletter {
+    background-color: white;
+    width: 550px;
+    padding: 24px;
+    margin: 30px;
+    border-radius: 8px;
+}
+.tytul {
+    font-size: 26px;
+    font-weight: bold;
+}
+.formularz {
+    display: flex;
+    gap: 10px;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+.przycisk {
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+
+.wynuki{
+    margin-top: 50px;
+    padding: 50px;
+}
+.wynik1{
+    background: blue;
+}
+.wynik2{
+    background: blue;
+}
+.wynik3{
+    background: blue;
+}
