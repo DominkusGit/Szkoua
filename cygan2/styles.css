@@ -1,0 +1,218 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.panel-informacyjny {
+    background-color: lightgray;
+    text-align: left;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+.panele {
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+
+.panels {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: white;
+    width: 50%;
+}
+
+.warszaty {
+    background-color: lightgray;
+    padding: 5px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.warszaty_jr {
+    display: flex;
+    align-items: center;
+    gap: 30%;
+}
+
+.warszaty_boks {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+
+.linkacz {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.paleta {
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.kolorki {
+    display: flex;
+    gap: 10px;
+}
+
+.granat {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 30%;
+}
+
+.fiolet {
+    background-color: blueviolet;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 30%;
+}
+
+.szary {
+    background-color: lightslategray;
+    color: black;
+    border-radius: 10px;
+    padding: 5px;
+    width: 30%;
+}
+
+.rejestracja {
+    background-color: lightgray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.szekboks {
+    accent-color: purple;
+}
+
+.regulamin {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.book {
+    background-color: lightgray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.book_boksy {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 10px;
+}
+
+.wyszukiwarka {
+    width: 150%;
+}
+
+.linkacz_book {
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.portal {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.portalowe_boksy {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.skluty {
+    background-color: blueviolet;
+    border-radius: 10px;
+    padding: 5px;
+    width: 25%;
+}
+
+.materialy {
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px;
+    width: 75%;
+}
+
+.plan {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 75%;
+}
+
+.przedmioty {
+    display: flex;
+    gap: 20px;
+    background-color: white;
+    align-items: center;
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 9px;
+}
+
+.przedmioty2 {
+    display: flex;
+    gap: 20px;
+    background-color: lightblue;
+    align-items: center;
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 9px;
+}
+
+.biletomat {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.biletomat_jr {
+    display: flex;
+    gap: 100px;
+}
+
+.wycieczka {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.trasa {
+    width: 100%;
+}
+
+.login {
+    background-color: lightgray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.login_button {
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
