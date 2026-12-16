@@ -216,3 +216,177 @@ body {
     width: 100%;
     text-align: center;
 }
+
+.posrania {
+    background-color: lightgray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.pobierania {
+    display: flex;
+    gap: 500px;
+}
+
+.pliki {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.srik {
+    background-color: white;
+    padding: 2px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.srikipik {
+    background-color: white;
+    padding: 2px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.przyciski {
+    display: flex;
+    flex-direction: column;
+    gap: 50%;
+    align-items: center;
+}
+
+.lank {
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.kanl {
+    background-color: whitesmoke;
+    border: 2px solid gray;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.czeczki {
+    display: flex;
+    gap: 350px;
+}
+
+.czeczki_jr {
+    display: flex;
+    flex-direction: row;
+}
+
+.czeki {
+    accent-color: purple;
+}
+
+
+.cygaboks {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.bokscygan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.cyger {
+    width: 25%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.dpd {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.dostawa {
+    width: 80%;
+}
+
+.email-dpd {
+    display: flex;
+}
+
+.dpdlink {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px;
+    text-decoration: none;
+}
+
+.ksiazeta {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.katalog {
+    display: flex;
+    gap: 40%;
+}
+
+.wysz15 {
+    width: 250px;
+}
+
+.ksionszki {
+    width: 250px;
+    
+}
+
+.tytul-ksionszki {
+    display: flex;
+    flex-direction: row;
+}
+
+.filter-15 {
+    background-color: blue;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.clear-15 {
+    background-color: lightgray;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    border: solid gray;
+}
+
+.cigan {
+    display: flex;
+}
+
+.szrekboks {
+    accent-color: purple;
+}
+
+.piersraken {
+    background-color: whitesmoke;
+    border: solid gray 1px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.sraken {
+    margin-left: 10px;
+}
